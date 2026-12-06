@@ -1,4 +1,4 @@
-<img src="controlled-chaos.jpg" alt="Andromeda: Controlled Chaos, issue 01">
+<img src="after-hours-cover.jpg" alt="A green-haired masquerade performer in a dark violet comic-book banner">
 
 **I turn bad ideas into surprisingly useful software.**
 
