@@ -18,7 +18,7 @@ A local design workspace that turns screenshots and notes into reusable style ru
 
 </details>
 
-### Lost Cloud
+### [Lost Cloud](https://github.com/Andromedagoddamn/lost-cloud)
 A self-hosted music archive and web player with a local library and offline playback.
 
 ![Lost Cloud · interface screenshot with demo data](lostcloud-ui.jpg)
@@ -82,4 +82,4 @@ The screenshot shows the client catalog with sample stationery and a local cart.
 
 ---
 
-Screenshots use demo content. The project cards are an index of work, not download links.
+Screenshots use demo content. Public projects link to their source repositories.
