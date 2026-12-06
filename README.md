@@ -1,8 +1,10 @@
-<img src="andromeda-banner.png" alt="Andromeda / Selected works">
+<img src="controlled-chaos.jpg" alt="Andromeda: Controlled Chaos, issue 01">
 
-Architecture student building software for design, music, and video.
+**I turn bad ideas into surprisingly useful software.**
 
-## Selected work
+Architecture by day. Strange tools after hours. If I can build it, I probably will.
+
+## 01 / The main act
 
 ### UI DNA Studio
 A local design workspace that turns screenshots and notes into reusable style rules and screen-level guidance.
@@ -40,7 +42,7 @@ A Windows video workspace for previewing and comparing frames before export.
 
 </details>
 
-## Tools & experiments
+## 02 / Side quests
 
 ### Storage
 A local file organizer built around previews, folders and drag-and-drop.
