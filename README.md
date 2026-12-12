@@ -1,8 +1,6 @@
 <img src="after-hours-cover.jpg" alt="A green-haired masquerade performer in a dark violet comic-book banner">
 
-**I turn bad ideas into surprisingly useful software.**
-
-Architecture by day. Strange tools after hours. If I can build it, I probably will.
+**I turn unhinged ideas into useful software.**
 
 ## 01 / The main act
 
